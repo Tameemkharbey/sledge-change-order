@@ -80,6 +80,15 @@ Tests mock all LLM calls — no API key needed to run them.
 └── Makefile
 ```
 
+## Sample Outputs
+
+Real LLM-generated outputs are committed in `tests/fixtures/outputs/`:
+
+- `sample_clean_output.json` — well-structured change order (all fields extracted)
+- `sample_messy_output.json` — faxed document with negative amount
+- `sample_incomplete_output.json` — informal memo (most fields null, flagged for review)
+- `sample_pdf_output.json` — PDF change order
+
 ## JSON Schema
 
 Auto-generate from the Pydantic model:
