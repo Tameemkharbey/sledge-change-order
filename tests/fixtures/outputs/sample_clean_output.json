@@ -1,0 +1,47 @@
+﻿{
+  "project_name": {
+    "value": "Riverside Plaza Mixed-Use Development",
+    "confidence": 0.85,
+    "needs_review": false
+  },
+  "contract_number": {
+    "value": "GC-2024-0847",
+    "confidence": 0.85,
+    "needs_review": false
+  },
+  "change_order_number": {
+    "value": "CO-012",
+    "confidence": 0.9,
+    "needs_review": false
+  },
+  "date": {
+    "value": "03/15/2025",
+    "confidence": 0.9,
+    "needs_review": false
+  },
+  "requested_by": {
+    "value": "Martinez & Sons Structural Engineering",
+    "confidence": 0.85,
+    "needs_review": false
+  },
+  "description": {
+    "value": "Additional foundation reinforcement required due to revised geotechnical",
+    "confidence": 0.8,
+    "needs_review": true
+  },
+  "amount": {
+    "value": 87450.0,
+    "confidence": 0.93,
+    "needs_review": false
+  },
+  "schedule_impact_days": {
+    "value": 14,
+    "confidence": 0.8,
+    "needs_review": true
+  },
+  "approval_status": {
+    "value": "approved",
+    "confidence": 0.88,
+    "needs_review": false
+  }
+}

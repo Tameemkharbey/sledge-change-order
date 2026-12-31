@@ -1,0 +1,78 @@
+{
+  "$defs": {
+    "FieldResult": {
+      "description": "Single extracted field with confidence scoring.",
+      "properties": {
+        "value": {
+          "anyOf": [
+            {},
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "title": "Value"
+        },
+        "confidence": {
+          "maximum": 1.0,
+          "minimum": 0.0,
+          "title": "Confidence",
+          "type": "number"
+        },
+        "needs_review": {
+          "default": false,
+          "title": "Needs Review",
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "confidence"
+      ],
+      "title": "FieldResult",
+      "type": "object"
+    }
+  },
+  "description": "Complete extraction result for a change order document.",
+  "properties": {
+    "project_name": {
+      "$ref": "#/$defs/FieldResult"
+    },
+    "contract_number": {
+      "$ref": "#/$defs/FieldResult"
+    },
+    "change_order_number": {
+      "$ref": "#/$defs/FieldResult"
+    },
+    "date": {
+      "$ref": "#/$defs/FieldResult"
+    },
+    "requested_by": {
+      "$ref": "#/$defs/FieldResult"
+    },
+    "description": {
+      "$ref": "#/$defs/FieldResult"
+    },
+    "amount": {
+      "$ref": "#/$defs/FieldResult"
+    },
+    "schedule_impact_days": {
+      "$ref": "#/$defs/FieldResult"
+    },
+    "approval_status": {
+      "$ref": "#/$defs/FieldResult"
+    }
+  },
+  "required": [
+    "project_name",
+    "contract_number",
+    "change_order_number",
+    "date",
+    "requested_by",
+    "description",
+    "amount",
+    "schedule_impact_days",
+    "approval_status"
+  ],
+  "title": "ChangeOrderExtraction",
+  "type": "object"
+}

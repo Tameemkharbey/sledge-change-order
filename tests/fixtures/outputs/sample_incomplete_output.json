@@ -1,0 +1,47 @@
+﻿{
+  "project_name": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true
+  },
+  "contract_number": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true
+  },
+  "change_order_number": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true
+  },
+  "date": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true
+  },
+  "requested_by": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true
+  },
+  "description": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true
+  },
+  "amount": {
+    "value": 6.0,
+    "confidence": 0.93,
+    "needs_review": false
+  },
+  "schedule_impact_days": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true
+  },
+  "approval_status": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true
+  }
+}

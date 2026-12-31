@@ -1,0 +1,47 @@
+﻿{
+  "project_name": {
+    "value": null,
+    "confidence": 0.0,
+    "needs_review": true
+  },
+  "contract_number": {
+    "value": "10-2023-445B",
+    "confidence": 0.85,
+    "needs_review": false
+  },
+  "change_order_number": {
+    "value": "3",
+    "confidence": 0.9,
+    "needs_review": false
+  },
+  "date": {
+    "value": "Jan 9 2025",
+    "confidence": 0.55,
+    "needs_review": true
+  },
+  "requested_by": {
+    "value": "D. Kowalski, Facilities Dept",
+    "confidence": 0.85,
+    "needs_review": false
+  },
+  "description": {
+    "value": "to reflect credit for vinyl tile NOT installed.",
+    "confidence": 0.8,
+    "needs_review": true
+  },
+  "amount": {
+    "value": -23100.0,
+    "confidence": 0.93,
+    "needs_review": false
+  },
+  "schedule_impact_days": {
+    "value": 8,
+    "confidence": 0.8,
+    "needs_review": true
+  },
+  "approval_status": {
+    "value": "pending",
+    "confidence": 0.88,
+    "needs_review": false
+  }
+}
