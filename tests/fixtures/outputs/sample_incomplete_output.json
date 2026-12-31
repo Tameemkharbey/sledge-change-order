@@ -1,4 +1,4 @@
-﻿{
+{
   "project_name": {
     "value": null,
     "confidence": 0.0,
@@ -25,18 +25,18 @@
     "needs_review": true
   },
   "description": {
-    "value": null,
-    "confidence": 0.0,
-    "needs_review": true
-  },
-  "amount": {
-    "value": 6.0,
-    "confidence": 0.93,
+    "value": "Switching from 4000 PSI to 5000 PSI concrete for the second\u2011floor slab pour",
+    "confidence": 0.9,
     "needs_review": false
   },
+  "amount": {
+    "value": 1200,
+    "confidence": 0.55,
+    "needs_review": true
+  },
   "schedule_impact_days": {
-    "value": null,
-    "confidence": 0.0,
+    "value": 0,
+    "confidence": 0.6,
     "needs_review": true
   },
   "approval_status": {
